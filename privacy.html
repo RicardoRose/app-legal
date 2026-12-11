@@ -31,10 +31,10 @@
   </div>
 
   <h2>1. Information stored on your device</h2>
-  <p>Everything you do in the app — check-ins, urge records, exercise results, breathing sessions, task progress, streak statistics, onboarding answers and settings — is saved in a local database on your device. We do not operate any servers that receive this data. We cannot access it, and we do not share or sell it. Because nothing is stored remotely, uninstalling the app (or erasing your device) removes this data.</p>
+  <p>Everything you do in the app — check-ins, urge records, exercise results, breathing sessions, task progress, streak statistics, onboarding answers and settings — is saved in a local database on your device. We do not operate any servers that receive this data; business data is never uploaded. We cannot access it. Because nothing is stored remotely, uninstalling the app (or erasing your device) removes this data. (See Section 2 for the one network request the app makes.)</p>
 
   <h2>2. Network requests</h2>
-  <p>The app runs almost entirely offline. The single exception: on first launch, to suggest an interface language, the app may send your IP address once to an IP geolocation service (such as <code>ipapi.co</code>, <code>ipwho.is</code>, <code>ip.sb</code> or <code>freeipapi</code>) to determine your country or region. No device identifier, account identifier or usage data is sent with it. You can change the language manually in settings at any time; the lookup result is only a starting default.</p>
+  <p>The app runs almost entirely offline. The single exception: on first launch, to suggest an interface language, the app sends your IP address once to public IP geolocation services (<code>ipapi.co</code>, <code>ipwho.is</code>, <code>api.ip.sb</code>, <code>freeipapi.com</code> and <code>api.myip.com</code> — five free services used as fallbacks for reachability). These third-party services log the requests they receive. The request carries no device identifier, account identifier or usage data — only your country or region is read from the response. You can change the language manually in settings at any time; the lookup result is only a starting default.</p>
 
   <h2>3. Content blocking (Apple Screen Time)</h2>
   <p>The optional Content Blocking feature uses Apple's Screen Time framework (Family Controls and Managed Settings). When you enable it:</p>
