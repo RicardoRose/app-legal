@@ -1,10 +1,10 @@
 # app-legal
 
-Privacy policies for apps published by RicardoRose. Published with GitHub Pages:
+Privacy policies and support pages for apps published by RicardoRose. Published with GitHub Pages:
 https://ricardorose.github.io/app-legal/
 
-| App | Privacy policy |
-| --- | --- |
-| BibleLumina — Holy Bible Read | [biblelumina-privacy.html](https://ricardorose.github.io/app-legal/biblelumina-privacy.html) |
-| SteadyNow — Focus & Habit Builder | [privacy.html](https://ricardorose.github.io/app-legal/privacy.html) |
-| Spudrot | [spudrot-privacy.html](https://ricardorose.github.io/app-legal/spudrot-privacy.html) |
+| App | Privacy policy | Support |
+| --- | --- | --- |
+| BibleLumina — Holy Bible Read | [biblelumina-privacy.html](https://ricardorose.github.io/app-legal/biblelumina-privacy.html) | [biblelumina-support.html](https://ricardorose.github.io/app-legal/biblelumina-support.html) |
+| SteadyNow — Focus & Habit Builder | [steadynow-privacy.html](https://ricardorose.github.io/app-legal/steadynow-privacy.html) | [steadynow-support.html](https://ricardorose.github.io/app-legal/steadynow-support.html) |
+| Spudrot | [spudrot-privacy.html](https://ricardorose.github.io/app-legal/spudrot-privacy.html) | [spudrot-support.html](https://ricardorose.github.io/app-legal/spudrot-support.html) |
