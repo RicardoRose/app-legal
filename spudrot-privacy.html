@@ -21,7 +21,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: December 24, 2026</p>
+  <p class="updated">Last updated: December 26, 2026</p>
 
   <p>Spudrot (the "app") is designed around one principle: <strong>your data stays on your device</strong>. This policy explains, in plain language, what information the app handles and the only situations in which any information leaves your device. It covers the iOS app distributed through Apple's App Store and TestFlight.</p>
 
@@ -30,7 +30,7 @@
   </div>
 
   <h2>1. Information stored on your device</h2>
-  <p>Everything you do in the app — focus sessions, daily goals, freshness records, challenge results, app-blocking selections, statistics and settings — is saved in a local database on your device. We do not operate any servers that receive this data; business data is never uploaded. We cannot access it. Because nothing is stored remotely, uninstalling the app (or erasing your device) removes this data.</p>
+  <p>Everything you do in the app — focus history (duration, start/end times and intent tags), daily goals, freshness records, streaks, achievements, app-blocking selections, statistics and settings — is saved in a local database on your device. We do not operate any servers that receive this data; business data is never uploaded. We cannot access it. Because nothing is stored remotely, uninstalling the app (or erasing your device) removes this data.</p>
   <p>The app has no account system. This data belongs to <strong>this app on this device</strong> and has nothing to do with your Apple ID. Switching, signing out of, or changing your App Store or TestFlight account does not move your records to another account, and does not let another account see or overwrite them — after a switch you still see exactly the same data. This is expected behaviour, not a sync failure. If you use iCloud or a full device backup, this local database is included in that system backup and restored with it.</p>
 
   <h2>2. Network requests</h2>
@@ -38,11 +38,11 @@
   <p>The only network activity that can occur is initiated by Apple's own systems: App Store and TestFlight communication (downloading the app and updates), in-app purchase and subscription processing, and receipt verification performed by Apple's StoreKit framework. All of this runs under Apple's own privacy terms; the app never receives your payment details from these exchanges.</p>
 
   <h2>3. Content blocking (Apple Screen Time)</h2>
-  <p>The optional app-blocking feature uses Apple's Screen Time framework (Family Controls and Managed Settings). When you enable it:</p>
+  <p>The app-blocking feature uses Apple's Screen Time framework (Family Controls, Managed Settings and Device Activity), including a custom Shield screen rendered by a system extension on your device. When you start a focus session with Real App Blocking enabled:</p>
   <ul>
-    <li>The apps and categories you select to block are stored only on your device.</li>
-    <li>Blocking is enforced by the operating system on your device; the app itself does not inspect the content of other apps.</li>
-    <li>We do not receive, upload or share your app usage, browsing history, or the contents of your blocking selection.</li>
+    <li>The apps, categories and websites you select to block are stored only on your device, and blocking starts and stops automatically with the focus session.</li>
+    <li>Blocking and the custom Shield screen are enforced by the operating system on your device; the app itself does not inspect the content of other apps.</li>
+    <li>The optional "Today's Screen Time" card is rendered entirely on your device by Apple's Device Activity Report extension. The app never receives raw usage numbers, and we do not receive, upload or share your app usage, browsing history, or the contents of your blocking selection.</li>
   </ul>
   <p>You can re-choose the selection or switch blocking off inside the app at any time. Screen Time data is processed by Apple under Apple's own privacy terms.</p>
 
@@ -54,9 +54,11 @@
 
   <h2>6. Permissions summary</h2>
   <ul>
-    <li><strong>Screen Time / Family Controls</strong> — used only if you enable app blocking; your selection stays on-device.</li>
+    <li><strong>Screen Time / Family Controls</strong> — used only if you enable app blocking; your selection stays on-device and blocking is enforced by the system, including the custom Shield screen.</li>
+    <li><strong>Notifications</strong> — optional local notifications for focus-complete, break-end and daily focus reminders. Generated on your device; we do not use remote push services.</li>
+    <li><strong>Live Activities</strong> — optional lock-screen / Dynamic Island countdown while a focus session is running. Rendered locally on your device; no data is sent to us.</li>
   </ul>
-  <p>The app does not request camera, microphone, location, contacts, photos or health data. It does not use push notifications; anything shown inside the app comes from your own activity on the device.</p>
+  <p>The app does not request camera, microphone, location, contacts, photos or health data.</p>
 
   <h2>7. Children</h2>
   <p>The app is intended for adult users and is not directed at children under 13. If you are under 18, please use the app under the guidance of a parent or guardian. If you believe a child has provided personal information to us, contact us and we will address it.</p>
