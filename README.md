@@ -7,3 +7,4 @@ https://ricardorose.github.io/app-legal/
 | --- | --- |
 | BibleLumina — Holy Bible Read | [biblelumina.html](https://ricardorose.github.io/app-legal/biblelumina.html) |
 | SteadyNow — Focus & Habit Builder | [privacy.html](https://ricardorose.github.io/app-legal/privacy.html) |
+| Spudrot | [spudrot-privacy.html](https://ricardorose.github.io/app-legal/spudrot-privacy.html) |
