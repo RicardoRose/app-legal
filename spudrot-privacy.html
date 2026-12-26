@@ -38,10 +38,10 @@
   <p>The only network activity that can occur is initiated by Apple's own systems: App Store and TestFlight communication (downloading the app and updates), in-app purchase and subscription processing, and receipt verification performed by Apple's StoreKit framework. All of this runs under Apple's own privacy terms; the app never receives your payment details from these exchanges.</p>
 
   <h2>3. Content blocking (Apple Screen Time)</h2>
-  <p>The app-blocking feature uses Apple's Screen Time framework (Family Controls, Managed Settings and Device Activity), including a custom Shield screen rendered by a system extension on your device. When you start a focus session with Real App Blocking enabled:</p>
+  <p>The app-blocking feature uses Apple's Screen Time framework (Family Controls, Managed Settings and Device Activity). When you start a focus session with Real App Blocking enabled:</p>
   <ul>
     <li>The apps, categories and websites you select to block are stored only on your device, and blocking starts and stops automatically with the focus session.</li>
-    <li>Blocking and the custom Shield screen are enforced by the operating system on your device; the app itself does not inspect the content of other apps.</li>
+    <li>Blocking is enforced by the operating system on your device, using the system Shield page; the app itself does not inspect the content of other apps.</li>
     <li>The optional "Today's Screen Time" card is rendered entirely on your device by Apple's Device Activity Report extension. The app never receives raw usage numbers, and we do not receive, upload or share your app usage, browsing history, or the contents of your blocking selection.</li>
   </ul>
   <p>You can re-choose the selection or switch blocking off inside the app at any time. Screen Time data is processed by Apple under Apple's own privacy terms.</p>
@@ -54,9 +54,8 @@
 
   <h2>6. Permissions summary</h2>
   <ul>
-    <li><strong>Screen Time / Family Controls</strong> — used only if you enable app blocking; your selection stays on-device and blocking is enforced by the system, including the custom Shield screen.</li>
+    <li><strong>Screen Time / Family Controls</strong> — used only if you enable app blocking; your selection stays on-device and blocking is enforced by the system.</li>
     <li><strong>Notifications</strong> — optional local notifications for focus-complete, break-end and daily focus reminders. Generated on your device; we do not use remote push services.</li>
-    <li><strong>Live Activities</strong> — optional lock-screen / Dynamic Island countdown while a focus session is running. Rendered locally on your device; no data is sent to us.</li>
   </ul>
   <p>The app does not request camera, microphone, location, contacts, photos or health data.</p>
 
