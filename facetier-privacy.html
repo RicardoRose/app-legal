@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — FaceTier</title>
+<style>
+  body { margin: 0; background: #ffffff; color: #1f2421; font: 16px/1.75 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 6px; }
+  h2 { font-size: 20px; margin: 40px 0 10px; }
+  h3 { font-size: 16px; margin: 28px 0 6px; }
+  p, li { color: #3c423e; }
+  .updated { color: #7d837e; font-size: 14px; margin-bottom: 32px; }
+  a { color: #0a7d62; }
+  ul { padding-left: 22px; }
+  .card { background: #f4f8f5; border: 1px solid #e0eae3; border-radius: 14px; padding: 18px 20px; margin: 20px 0; }
+  .card p { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 28, 2026</p>
+
+  <p>FaceTier: AI Face Analysis (the "app", "we", "us") is a facial-proportion scoring and styling-advice app. This policy explains, in plain language, what information the app handles, when information leaves your device, and what we do with it. It covers the iOS app distributed through Apple's App Store and TestFlight.</p>
+
+  <div class="card">
+    <p><strong>Short version:</strong> your free 1.0–10.0 face score is calculated entirely on your device — no photo is uploaded for it. The optional AI Detailed Report (paid with credits) is the only time your photo is sent to our server, and we do not store it. There are no accounts, no analytics, no advertising and no tracking.</p>
+  </div>
+
+  <h2>1. Information stored on your device</h2>
+  <p>The app has no account system. The following is saved in a local database on your device and is not uploaded:</p>
+  <ul>
+    <li>Your scan history: the 1.0–10.0 score, dimension scores, face shape, tier, photo landmarks, and any AI Detailed Report you unlocked.</li>
+    <li>The photo you scanned (kept locally so you can view it in history; you can delete a record at any time).</li>
+    <li>Your optional self-reported profile (for example: age range, sex, styling goals) and settings.</li>
+    <li>A randomly generated anonymous device identifier (see section 4) and a local display of your credit balance.</li>
+  </ul>
+  <p>Deleting a record in History, using Clear Data in Settings, or uninstalling the app removes this local data.</p>
+
+  <h2>2. Your free score is calculated on your device</h2>
+  <p>When you take a photo or pick one from your photo library, the app detects facial landmarks and measures facial proportions (such as symmetry, facial thirds and fifths, contour, eye area, lips and nose, and overall harmony) entirely on your device. The photo is not uploaded for this step, and the score does not change between runs: the same photo gives the same score.</p>
+
+  <h2>3. AI Detailed Report — the only time your photo leaves your device</h2>
+  <p>The AI Detailed Report is optional and costs credits. It runs only after you explicitly choose to unlock it. When it runs:</p>
+  <ul>
+    <li>The photo you are reporting on is sent over an encrypted connection (HTTPS) to our backend server, which forwards it to a third-party AI model provider that we use to generate the report.</li>
+    <li>The photo is used for one purpose only — producing your report (surface observations such as nasolabial folds, dark circles, under-eye bags, hairline, hair density and skin clarity, plus styling suggestions).</li>
+    <li>We do not store your photo on our servers, and we do not use it to train models. Our AI providers act on our behalf under terms that prohibit using your data for advertising or model training; a provider may retain a request for a limited period for abuse monitoring before it is deleted.</li>
+    <li>Depending on our configuration, the AI model provider may be one of: OpenAI (United States), Google (Gemini, United States), Alibaba Cloud (DashScope) or Volcano Engine (ByteDance). Only the provider in use at the time receives the request.</li>
+  </ul>
+  <p>We do not use your photo or report to create advertising profiles, to identify you, or to transfer it to data brokers.</p>
+
+  <h2>4. Device identifier, credits and purchases</h2>
+  <p>Because FaceTier has no accounts, buying credits requires a lightweight identifier:</p>
+  <ul>
+    <li><strong>Device ID:</strong> the first time the app needs to contact our server, it generates a random anonymous identifier and keeps it in the app's storage. It is not the Apple ID, the IDFA (advertising identifier), your phone number or any hardware serial number. We use it to maintain your credit balance, to recognise the same device across requests and to prevent abuse of the credit system.</li>
+    <li><strong>Purchase history:</strong> when you buy a credit pack, Apple's App Store provides a signed transaction receipt to the app, which forwards it to our server so we can verify the purchase and add credits to your balance. We store the product identifier, transaction identifier and verification result so that purchases can be honoured, duplicate or fraudulent purchases can be refused, and support or refund requests can be answered. We never see your card number, billing address or other payment credentials — those are handled by Apple.</li>
+  </ul>
+  <p>We may keep these records for as long as you use the app and afterwards as necessary to meet legal, accounting and fraud-prevention obligations.</p>
+
+  <h2>5. What we do not collect</h2>
+  <ul>
+    <li>No account, name, email address, password or phone number.</li>
+    <li>No location, contacts, health, fitness, microphone audio or browsing data.</li>
+    <li>No analytics SDKs, no crash-reporting third-party trackers, no advertising SDKs, no cross-app tracking, no IDFA or ATT permission.</li>
+    <li>Nothing is sold or shared with data brokers.</li>
+  </ul>
+
+  <h2>6. Permissions</h2>
+  <ul>
+    <li><strong>Camera</strong> — to take a selfie for scoring. Used only at your request; the picture stays on your device unless you unlock an AI Detailed Report.</li>
+    <li><strong>Photos</strong> — only to let you choose a photo to scan. The app reads only the photo you pick (or receive via the system photo picker); it does not browse or upload your library.</li>
+  </ul>
+  <p>The app does not request location, microphone, contacts, health, notification or network-tracking permissions. You can revoke camera or photo access at any time in iOS Settings.</p>
+
+  <h2>7. Payments and credits</h2>
+  <p>Credit packs (for example, 10 credits and 30 credits) are consumable in-app purchases processed entirely by Apple. We never see or receive your payment details. Credits are unlocked on your account only after Apple's receipt is verified; if an AI analysis fails, the credit is returned to your balance automatically. Purchases from another Apple ID or device remain with that Apple ID. There is no subscription and no auto-renewal.</p>
+
+  <h2>8. Security and international transfers</h2>
+  <p>Data in transit is protected with HTTPS/TLS. Our server and its sub-processors (for example the AI model provider generating your report) may process data in countries other than your own; where required, we rely on appropriate safeguards for such transfers. No method of transmission is 100% secure, but we limit the data we handle to the minimum described in this policy.</p>
+
+  <h2>9. Retention and deletion</h2>
+  <ul>
+    <li><strong>Photo sent for an AI report:</strong> processed in transit; not stored by us.</li>
+    <li><strong>Report content:</strong> returned to and stored on your device in History; not kept on our server.</li>
+    <li><strong>Device ID, credit balance and purchase records:</strong> kept while you use the app and afterwards as needed for legal and fraud-prevention purposes.</li>
+    <li><strong>Deleting your data:</strong> in the app, delete individual History records or use Clear Data in Settings. Uninstalling the app removes local data. You can also email us at the address below to request deletion of the server-side credit and purchase records associated with your Device ID, or to exercise any other right you have.</li>
+  </ul>
+
+  <h2>10. Children</h2>
+  <p>FaceTier is not directed at children under 13, and we do not knowingly collect personal information from children. Do not upload photos of anyone under 18. If you believe a child has used the app, contact us and we will help delete any data.</p>
+
+  <h2>11. Your rights</h2>
+  <p>Depending on where you live, you may have the right to access, correct, delete, restrict or object to processing of your data, and to lodge a complaint with a data-protection authority. Because the app has no account, we identify server-side records only by the anonymous Device ID; please include it if you can find it in the app's Settings. You will never be denied service or charged differently for exercising your rights.</p>
+
+  <h2>12. Changes to this policy</h2>
+  <p>We may update this policy if our data practices change; the revision date at the top will change accordingly. Material changes will be highlighted in the app or on this page before they take effect. Continued use after an update means you accept the revised policy.</p>
+
+  <h2>13. Contact</h2>
+  <p>Questions about this policy or your data: <a href="mailto:brucerose1357@gmail.com">brucerose1357@gmail.com</a>. You can also reach us through the developer contact information on the App Store page.</p>
+
+  <p style="margin-top:40px"><a href="facetier-support.html">Support</a> &nbsp;·&nbsp; <a href="facetier-terms.html">Terms of Use</a></p>
+</main>
+</body>
+</html>
